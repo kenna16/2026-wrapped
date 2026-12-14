@@ -7,6 +7,10 @@ GitHub: [@kenna16](https://github.com/kenna16)
 
 Email: itskennasworld@gmail.com
 
+Buy Me a Coffee: [buymeacoffee.com/itskennasworld](https://buymeacoffee.com/itskennasworld)
+
+LinkedIn: [linkedin.com/in/mckennafuller](https://www.linkedin.com/in/mckennafuller)
+
 ## Copyright
 
 Copyright (c) 2026 McKenna Fuller. All rights reserved.
